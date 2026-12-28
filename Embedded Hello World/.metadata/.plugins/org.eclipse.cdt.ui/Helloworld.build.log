@@ -1,0 +1,10 @@
+08:51:05 **** Incremental Build of configuration Debug for project Helloworld ****
+make -j4 all 
+arm-none-eabi-size   Helloworld.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3764	    108	   1588	   5460	   1554	Helloworld.elf
+Finished building: default.size.stdout
+ 
+
+08:51:05 Build Finished. 0 errors, 0 warnings. (took 353ms)
+

@@ -1,0 +1,776 @@
+2026-12-28 08:37:25,889 [INFO] Activator:177 - 
+
+
+2026-12-28 08:37:25,889 [INFO] Activator:178 - !SESSION log4j initialized
+2026-12-28 08:37:33,935 [ERROR] AnalyticsContext:980 - The ST intranet updater server is unknown: mcucrossselector.codex.cro.st.com
+2026-12-28 08:38:02,766 [INFO] McuFinderGlobals:39 - Set McuFinder mode to 2 (CubeIDE integrated)
+2026-12-28 08:38:03,579 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913
+2026-12-28 08:38:03,610 [INFO] DbMcusXml:72 - Set database path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/mcu/
+2026-12-28 08:38:03,610 [INFO] ApiDb:260 - Set plugin database path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/boardmanager/
+2026-12-28 08:38:03,626 [WARN] ApiDb:245 - Overriding images path with different value:  => C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/
+2026-12-28 08:38:03,657 [INFO] ApiDb:226 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-28 08:38:03,657 [INFO] DbMcusAds:119 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-28 08:38:03,922 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-28 08:38:04,235 [INFO] RulesReader:57 - Compatibility file has been processed (281 Rules)
+2026-12-28 08:38:04,438 [INFO] DbMcusXml:72 - Set database path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/mcu/
+2026-12-28 08:38:04,438 [INFO] ApiDb:260 - Set plugin database path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/boardmanager/
+2026-12-28 08:38:04,438 [INFO] ApiDb:247 - Set plugin images path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/
+2026-12-28 08:38:04,438 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,438 [INFO] ApiDb:226 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-28 08:38:04,438 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,438 [INFO] DbMcusAds:119 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-28 08:38:04,438 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,438 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,438 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-28 08:38:04,594 [INFO] MainPanel:230 - HeapMemory: 268435456
+2026-12-28 08:38:04,766 [INFO] DbMcusXml:72 - Set database path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/mcu/
+2026-12-28 08:38:04,766 [INFO] ApiDb:260 - Set plugin database path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/boardmanager/
+2026-12-28 08:38:04,766 [INFO] ApiDb:247 - Set plugin images path to: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/
+2026-12-28 08:38:04,766 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,766 [INFO] ApiDb:226 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-28 08:38:04,766 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,766 [INFO] DbMcusAds:119 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-28 08:38:04,766 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,766 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\dell\.stmcufinder\plugins\mcufinder/ => C:\Users\dell\.stmcufinder\plugins\mcufinder
+2026-12-28 08:38:04,766 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\dell\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-28 08:38:04,797 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913
+2026-12-28 08:38:04,797 [INFO] PluginManage:188 - Search for loadable plugins [exclusion list=, ]
+2026-12-28 08:38:04,813 [INFO] PluginManage:302 - Check plugin analytics
+2026-12-28 08:38:05,047 [ERROR] AnalyticsContext:980 - The ST intranet updater server is unknown: mcucrossselector.codex.cro.st.com
+2026-12-28 08:38:05,172 [INFO] AnalyticsPlugin:257 - Accepted Software Licenses: 
+2026-12-28 08:38:05,172 [INFO] AnalyticsPlugin:259 - Accepted CMSIS Pack Licenses: 
+2026-12-28 08:38:05,172 [INFO] AnalyticsPlugin:261 - Accepted Firmware Licenses: 
+2026-12-28 08:38:05,188 [INFO] PluginManage:352 - Loaded plugin analytics (category:tool,tabindex:-1)
+2026-12-28 08:38:05,188 [INFO] PluginManage:302 - Check plugin clock
+2026-12-28 08:38:05,235 [INFO] PluginManage:352 - Loaded plugin clock (category:base,tabindex:2)
+2026-12-28 08:38:05,235 [INFO] PluginManage:302 - Check plugin ddr
+2026-12-28 08:38:05,235 [INFO] PluginManage:352 - Loaded plugin ddr (category:tool,tabindex:6)
+2026-12-28 08:38:05,235 [INFO] PluginManage:302 - Check plugin filemanager
+2026-12-28 08:38:05,547 [INFO] PluginManage:352 - Loaded plugin filemanager (category:base,tabindex:10)
+2026-12-28 08:38:05,547 [INFO] PluginManage:302 - Check plugin ipmanager
+2026-12-28 08:38:05,578 [INFO] PluginManage:352 - Loaded plugin ipmanager (category:base,tabindex:5)
+2026-12-28 08:38:05,578 [INFO] PluginManage:302 - Check plugin lpbam
+2026-12-28 08:38:05,641 [INFO] PluginManage:352 - Loaded plugin lpbam (category:base,tabindex:0)
+2026-12-28 08:38:05,641 [INFO] PluginManage:302 - Check plugin pinoutandconfiguration
+2026-12-28 08:38:05,672 [INFO] PluginManage:352 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2026-12-28 08:38:05,672 [INFO] PluginManage:302 - Check plugin pinoutconfig
+2026-12-28 08:38:05,797 [INFO] PluginManage:352 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2026-12-28 08:38:05,813 [INFO] PluginManage:302 - Check plugin power
+2026-12-28 08:38:05,860 [INFO] PluginManage:352 - Loaded plugin power (category:power,tabindex:4)
+2026-12-28 08:38:05,860 [INFO] PluginManage:302 - Check plugin projectmanager
+2026-12-28 08:38:05,906 [INFO] PluginManage:352 - Loaded plugin projectmanager (category:projectmanager,tabindex:3)
+2026-12-28 08:38:05,906 [INFO] PluginManage:302 - Check plugin thirdparty
+2026-12-28 08:38:06,391 [WARN] IntegrityCheckThread:78 - waiting for thirdparty lock release [integrity check]
+2026-12-28 08:38:06,391 [INFO] PluginManage:352 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2026-12-28 08:38:06,391 [INFO] IntegrityCheckThread:80 - entering critical section [integrity check]
+2026-12-28 08:38:06,391 [INFO] PluginManage:302 - Check plugin tools
+2026-12-28 08:38:06,391 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [1/15]
+2026-12-28 08:38:06,500 [INFO] PluginManage:352 - Loaded plugin tools (category:base,tabindex:7)
+2026-12-28 08:38:06,500 [INFO] PluginManage:302 - Check plugin tutovideos
+2026-12-28 08:38:06,953 [INFO] PluginManage:352 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2026-12-28 08:38:06,953 [INFO] PluginManage:302 - Check plugin updater
+2026-12-28 08:38:07,000 [INFO] PluginManage:352 - Loaded plugin updater (category:base,tabindex:12)
+2026-12-28 08:38:07,000 [INFO] PluginManage:275 - PluginManage : Loaded plugins [14]
+2026-12-28 08:38:07,594 [INFO] PinOutPanel:1465 - setPackage(No Configuration,No Configuration)
+2026-12-28 08:38:07,797 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:07,797 [INFO] PluginManager:213 - loadIPPluginJar : add adc
+2026-12-28 08:38:07,875 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:07,875 [INFO] PluginManager:213 - loadIPPluginJar : add aes
+2026-12-28 08:38:07,938 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:07,938 [INFO] PluginManager:213 - loadIPPluginJar : add can
+2026-12-28 08:38:07,953 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:07,953 [INFO] PluginManager:213 - loadIPPluginJar : add comp
+2026-12-28 08:38:08,000 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,000 [INFO] PluginManager:213 - loadIPPluginJar : add cryp
+2026-12-28 08:38:08,016 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,016 [INFO] PluginManager:213 - loadIPPluginJar : add dfsdm
+2026-12-28 08:38:08,031 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,031 [INFO] PluginManager:213 - loadIPPluginJar : add dma
+2026-12-28 08:38:08,125 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,125 [INFO] PluginManager:213 - loadIPPluginJar : add dma3
+2026-12-28 08:38:08,156 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,156 [INFO] PluginManager:213 - loadIPPluginJar : add fatfs
+2026-12-28 08:38:08,250 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,250 [INFO] PluginManager:213 - loadIPPluginJar : add fmc
+2026-12-28 08:38:08,266 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,266 [INFO] PluginManager:213 - loadIPPluginJar : add freertos
+2026-12-28 08:38:08,281 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,281 [INFO] PluginManager:213 - loadIPPluginJar : add genericplugin
+2026-12-28 08:38:08,484 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,484 [INFO] PluginManager:213 - loadIPPluginJar : add gfxmmu
+2026-12-28 08:38:08,828 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,828 [INFO] PluginManager:213 - loadIPPluginJar : add gic
+2026-12-28 08:38:08,859 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:08,859 [INFO] PluginManager:213 - loadIPPluginJar : add gpio
+2026-12-28 08:38:09,016 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,016 [INFO] PluginManager:213 - loadIPPluginJar : add gtzc
+2026-12-28 08:38:09,062 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,062 [INFO] PluginManager:213 - loadIPPluginJar : add hash
+2026-12-28 08:38:09,156 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,156 [INFO] PluginManager:213 - loadIPPluginJar : add i2c
+2026-12-28 08:38:09,234 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,234 [INFO] PluginManager:213 - loadIPPluginJar : add i2s
+2026-12-28 08:38:09,250 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,250 [INFO] PluginManager:213 - loadIPPluginJar : add ipddr
+2026-12-28 08:38:09,406 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [2/15]
+2026-12-28 08:38:09,422 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,422 [INFO] PluginManager:213 - loadIPPluginJar : add linkedlist
+2026-12-28 08:38:09,484 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,484 [INFO] PluginManager:213 - loadIPPluginJar : add lorawan
+2026-12-28 08:38:09,547 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,547 [INFO] PluginManager:213 - loadIPPluginJar : add ltdc
+2026-12-28 08:38:09,578 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,578 [INFO] PluginManager:213 - loadIPPluginJar : add mdma
+2026-12-28 08:38:09,594 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,594 [INFO] PluginManager:213 - loadIPPluginJar : add nvic
+2026-12-28 08:38:09,687 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,687 [INFO] PluginManager:213 - loadIPPluginJar : add opamp
+2026-12-28 08:38:09,859 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,859 [INFO] PluginManager:213 - loadIPPluginJar : add openamp
+2026-12-28 08:38:09,968 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:09,968 [INFO] PluginManager:213 - loadIPPluginJar : add pdm2pcm
+2026-12-28 08:38:10,000 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,015 [INFO] PluginManager:213 - loadIPPluginJar : add plateformsettings
+2026-12-28 08:38:10,047 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,047 [INFO] PluginManager:213 - loadIPPluginJar : add quadspi
+2026-12-28 08:38:10,078 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,078 [INFO] PluginManager:213 - loadIPPluginJar : add resmgrutility
+2026-12-28 08:38:10,234 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,234 [INFO] PluginManager:213 - loadIPPluginJar : add sai
+2026-12-28 08:38:10,375 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,375 [INFO] PluginManager:213 - loadIPPluginJar : add spi
+2026-12-28 08:38:10,531 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,531 [INFO] PluginManager:213 - loadIPPluginJar : add stm32_wpan
+2026-12-28 08:38:10,547 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,547 [INFO] PluginManager:213 - loadIPPluginJar : add tim
+2026-12-28 08:38:10,640 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,640 [INFO] PluginManager:213 - loadIPPluginJar : add touchsensing
+2026-12-28 08:38:10,687 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,687 [INFO] PluginManager:213 - loadIPPluginJar : add tracer_emb
+2026-12-28 08:38:10,734 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,734 [INFO] PluginManager:213 - loadIPPluginJar : add ts
+2026-12-28 08:38:10,734 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,734 [INFO] PluginManager:213 - loadIPPluginJar : add tsc
+2026-12-28 08:38:10,750 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,750 [INFO] PluginManager:213 - loadIPPluginJar : add ucpd
+2026-12-28 08:38:10,828 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,843 [INFO] PluginManager:213 - loadIPPluginJar : add usart
+2026-12-28 08:38:10,937 [INFO] IPUIPlugin:75 - create IPUIPlugin
+2026-12-28 08:38:10,937 [INFO] PluginManager:213 - loadIPPluginJar : add usbx
+2026-12-28 08:38:11,730 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,011 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,027 [INFO] DbMcusAds:47 - JSON generation date=Fri Dec 04 13:32:05 IST 2026 (1796371325074)
+2026-12-28 08:38:12,027 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,214 [WARN] DetailPanel:320 - Failed to get advertising image, set to default
+2026-12-28 08:38:12,417 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [3/15]
+2026-12-28 08:38:12,496 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,496 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,496 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,496 [WARN] DetailPanel:320 - Failed to get advertising image, set to default
+2026-12-28 08:38:12,496 [FATAL] Updater:297 - Updater called before beeing initialized
+2026-12-28 08:38:12,589 [INFO] Updater:1026 - Updater Version found : 6.5.0
+2026-12-28 08:38:12,621 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913
+2026-12-28 08:38:13,558 [INFO] MainUpdater:2729 - connection check result : 10
+2026-12-28 08:38:13,558 [INFO] MainUpdater:276 - Updater Check For Update Now.
+2026-12-28 08:38:13,558 [INFO] MicroXplorer:477 - Change Database Version : DB.6.0.50
+2026-12-28 08:38:14,214 [INFO] CheckServerUpdateThread:115 - End of CheckServer Thread
+2026-12-28 08:38:14,277 [INFO] MainUpdater:2729 - connection check result : 10
+2026-12-28 08:38:14,308 [INFO] McuFinderGlobals:52 - Set McuFinderConnectedMode to true
+2026-12-28 08:38:15,401 [INFO] ServerAccessManage:359 - Download File mcusAds.json._tmp_
+2026-12-28 08:38:15,448 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:15,448 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [1/15]
+2026-12-28 08:38:15,526 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:38:15,683 [INFO] ServerAccessManage:359 - Download File cube-finder-db.zip
+2026-12-28 08:38:18,464 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:18,464 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [2/15]
+2026-12-28 08:38:21,479 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:21,479 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [3/15]
+2026-12-28 08:38:24,481 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:24,481 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [4/15]
+2026-12-28 08:38:27,496 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:27,496 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [5/15]
+2026-12-28 08:38:30,512 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:30,512 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [6/15]
+2026-12-28 08:38:33,527 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:33,527 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [7/15]
+2026-12-28 08:38:36,542 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:36,542 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [8/15]
+2026-12-28 08:38:38,729 [INFO] FileExtend:235 - Unzip File : cube-finder-db.zip
+2026-12-28 08:38:38,729 [INFO] FileExtend:250 - Standard Zip Deflate
+2026-12-28 08:38:39,557 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:39,557 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [9/15]
+2026-12-28 08:38:41,932 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:38:42,229 [ERROR] ServerAccessManage:1032 - Warning during Server Connexion :  Unknown host xsel.stmcufinder.com
+2026-12-28 08:38:42,229 [ERROR] ServerAccessManage:537 - Unknown host server name. : crdb.zip.
+2026-12-28 08:38:42,573 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:42,573 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [10/15]
+2026-12-28 08:38:45,588 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:45,588 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [11/15]
+2026-12-28 08:38:48,603 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:48,603 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [12/15]
+2026-12-28 08:38:51,607 [WARN] MainUpdater:1180 - Updater busy. Cannot search thirdparties
+2026-12-28 08:38:51,607 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [13/15]
+2026-12-28 08:38:51,904 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:38:53,544 [INFO] DbMcusAds:47 - JSON generation date=Fri Dec 04 13:32:05 IST 2026 (1796371325074)
+2026-12-28 08:38:53,576 [ERROR] TargetSelectorAdapter:236 - Unable to refresh data
+2026-12-28 08:38:54,107 [INFO] McuFinderGlobals:52 - Set McuFinderConnectedMode to true
+2026-12-28 08:38:54,122 [INFO] MultiScanPanel:195 - Auto-refresh data requested => check proxy status ongoing
+2026-12-28 08:38:54,138 [INFO] FinderPluginLoader:87 - Searching for filters in installed packs
+2026-12-28 08:38:54,529 [INFO] ApiDb:567 - Connected to CubeFinder SQLite database (C:\Users\dell\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2026-12-28 08:38:54,825 [INFO] ApiDb:654 - CubeFinder database Data Model version=2.1
+2026-12-28 08:38:54,825 [INFO] ApiDb:655 - CubeFinder database Configuration version=3.0.42
+2026-12-28 08:38:54,825 [INFO] ApiDb:656 - CubeFinder database generation date=2026-12-21 (1797842992)
+2026-12-28 08:38:54,825 [INFO] ApiDb:657 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.1.0, FP-SNS-MOTENV1_V5.1.0, FP-SNS-MOTENVWB1_V1.5.0, FP-SNS-SMARTAG2_V1.2.0, FP-SNS-STBOX1_V2.1.0, STM32Cube_FW_C0_V1.4.1, STM32Cube_FW_F4_V1.28.3, STM32Cube_FW_F7_V1.17.4, STM32Cube_FW_G0_V1.6.3, STM32Cube_FW_G4_V1.6.2, STM32Cube_FW_H5_V1.7.0, STM32Cube_FW_H7RS_V1.3.0, STM32Cube_FW_H7_V1.13.1, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L4_V1.18.2, STM32Cube_FW_L5_V1.6.0, STM32Cube_FW_N6_V1.4.1, STM32Cube_FW_U0_V1.3.0, STM32Cube_FW_U3_V1.5.0, STM32Cube_FW_U5_V1.9.0, STM32Cube_FW_WB0_V1.5.0, STM32Cube_FW_WBA_V1.11.0, STM32Cube_FW_WB_V1.25.0, STM32Cube_FW_WL3_V1.6.0, STM32Cube_FW_WL_V1.7.0, X-CUBE-ALGOBUILD_V1.5.0, X-CUBE-ALS_V1.0.2, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7RS_V1.3.0, X-CUBE-AZRTOS-H7_V3.5.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V2.0.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.1.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V4.3.0, X-CUBE-EEPRMA1_V5.2.0, X-CUBE-FREERTOS_V1.6.0, X-CUBE-GNSS1_V7.1.1, X-CUBE-MEMS1_V13.1.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V2.0.0, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-ST67W61_V1.3.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.3, X-CUBE-WBA_V1.1.0]
+2026-12-28 08:38:55,950 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.5.0
+2026-12-28 08:38:56,216 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.3
+2026-12-28 08:38:56,481 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.1.0
+2026-12-28 08:38:56,528 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.2
+2026-12-28 08:38:56,575 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-SMBUS.2.1.1.pdsc: PDSC version is not supported
+2026-12-28 08:38:56,606 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2026-12-28 08:38:56,685 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-WBA.1.2.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:56,841 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2026-12-28 08:38:56,919 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.6.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:56,950 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENV1.5.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,091 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.3.0
+2026-12-28 08:38:57,138 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\WES.I-CUBE-Cesium.1.4.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,200 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2026-12-28 08:38:57,263 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.1
+2026-12-28 08:38:57,278 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENVWB1.1.5.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,309 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.9.1
+2026-12-28 08:38:57,341 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2026-12-28 08:38:57,372 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST60.1.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,403 [WARN] PackLoader:238 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2026-12-28 08:38:57,419 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\Cesanta.I-CUBE-Mongoose.7.23.3.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,450 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STBOX1.2.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,481 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2026-12-28 08:38:57,513 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-FLIGHT1.5.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:57,575 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-28 08:38:57,575 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-28 08:38:57,591 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-28 08:38:57,591 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-28 08:38:57,591 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-12-28 08:38:57,606 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2026-12-28 08:38:57,794 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.2.0
+2026-12-28 08:38:57,841 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2026-12-28 08:38:57,950 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.8.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:58,028 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2026-12-28 08:38:58,169 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE1.7.1.0
+2026-12-28 08:38:58,278 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2026-12-28 08:38:58,387 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.2.0
+2026-12-28 08:38:58,528 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.1.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:58,700 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2026-12-28 08:38:58,841 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2026-12-28 08:38:58,950 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1.pdsc: PDSC version is not supported
+2026-12-28 08:38:58,997 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2026-12-28 08:38:59,091 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.6.0
+2026-12-28 08:38:59,215 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-TCPP.4.2.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:59,278 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\RealThread.X-CUBE-RT-Thread_Nano.4.1.1.pdsc: PDSC version is not supported
+2026-12-28 08:38:59,278 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2026-12-28 08:38:59,309 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.5.0.pdsc: PDSC version is not supported
+2026-12-28 08:38:59,372 [WARN] PackLoader:238 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2026-12-28 08:38:59,450 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.2.0
+2026-12-28 08:38:59,528 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.1
+2026-12-28 08:38:59,575 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.0
+2026-12-28 08:38:59,754 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.12.1.0
+2026-12-28 08:39:00,285 [WARN] PackLoader:238 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2026-12-28 08:39:00,582 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2026-12-28 08:39:00,613 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.2.0.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:00,660 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2026-12-28 08:39:00,754 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2026-12-28 08:39:00,832 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2026-12-28 08:39:00,973 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-IPS.3.2.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:01,051 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.eDS-WB_DPC_TT-BIDIR.2.1.1.pdsc: PDSC version is not supported
+2026-12-28 08:39:01,082 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.3.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:01,285 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.0.0
+2026-12-28 08:39:01,504 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2026-12-28 08:39:01,629 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.27.0
+2026-12-28 08:39:01,707 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.5.0
+2026-12-28 08:39:01,754 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.eDS-WB_DPC_VIENNA.1.2.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:01,770 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.eDS-WB_DPC_3PH2L-BIDIR.1.1.1.pdsc: PDSC version is not supported
+2026-12-28 08:39:01,832 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC13.1.1.0
+2026-12-28 08:39:01,895 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.3.0.0
+2026-12-28 08:39:02,020 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.3.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:02,051 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.1.0
+2026-12-28 08:39:02,113 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.1.0
+2026-12-28 08:39:02,145 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.1
+2026-12-28 08:39:02,176 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-DPower.1.3.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:02,254 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-28 08:39:02,254 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2026-12-28 08:39:02,270 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-28 08:39:02,270 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-28 08:39:02,270 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-12-28 08:39:02,473 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.13.1.0
+2026-12-28 08:39:02,816 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2026-12-28 08:39:02,879 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.1.0
+2026-12-28 08:39:02,910 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,035 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,035 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-12-28 08:39:03,082 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\quantropi.X-CUBE-qispace-sdk-base.2.1.0.pdsc: PDSC version is not supported
+2026-12-28 08:39:03,144 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.2.0.0
+2026-12-28 08:39:03,254 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2026-12-28 08:39:03,426 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2026-12-28 08:39:03,441 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2026-12-28 08:39:03,472 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC7.2.0.0
+2026-12-28 08:39:03,519 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2026-12-28 08:39:03,597 [ERROR] Engine:463 - C:\Users\dell\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-TOF1.3.4.3.pdsc: PDSC version is not supported
+2026-12-28 08:39:03,597 [INFO] ThirdParty:925 - Integrity check success = true
+2026-12-28 08:39:03,597 [INFO] IntegrityCheckThread:94 - exiting critical section [integrity check]
+2026-12-28 08:39:03,597 [INFO] IntegrityCheckThread:97 - End integrity checks thread
+2026-12-28 08:39:06,816 [INFO] ApiDb:212 - Found 97 in-development CPN: [NUCLEO-C031C6, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32L4R5QGI6STR, STM32U595ZJT6Q, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U5A5ZJT6Q, STM32U5A9BJY6QTR, STM32U5A9NJH6Q]
+2026-12-28 08:39:06,831 [INFO] DbMcus:201 - Found 5504 MCUs, 5136 are supported
+2026-12-28 08:39:06,847 [INFO] ApiDb:407 - Load user favorites file C:\Users\dell/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-28 08:39:06,847 [INFO] ApiDb:411 - User favorites MCUs=[]
+2026-12-28 08:39:06,847 [INFO] DbMcus:207 - Set 0 / 0 favorites MCUs
+2026-12-28 08:39:11,393 [INFO] ServerAccessManage:359 - Download File 
+2026-12-28 08:39:11,503 [INFO] LoadUrlFilesThread:173 - End of LoadServerUrlFiles without Thread
+2026-12-28 08:39:11,581 [INFO] DetailPanel:315 - Set advertising image to C:/Users/dell/STM32Cube/Repository/\en.cube-for-agenticai-cubemx.png
+2026-12-28 08:39:14,799 [INFO] MultiScanPanel:787 - Auto Refresh Data is needed due to updater interval setting
+2026-12-28 08:39:15,596 [INFO] ServerAccessManage:359 - Download File mcusAds.json._tmp_
+2026-12-28 08:39:15,734 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:39:15,984 [INFO] ServerAccessManage:359 - Download File cube-finder-db.zip
+2026-12-28 08:39:25,593 [INFO] FileExtend:235 - Unzip File : cube-finder-db.zip
+2026-12-28 08:39:25,593 [INFO] FileExtend:250 - Standard Zip Deflate
+2026-12-28 08:39:27,718 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:39:28,186 [ERROR] ServerAccessManage:1032 - Warning during Server Connexion :  Unknown host xsel.stmcufinder.com
+2026-12-28 08:39:28,186 [ERROR] ServerAccessManage:537 - Unknown host server name. : crdb.zip.
+2026-12-28 08:39:29,686 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:39:30,936 [INFO] DbMcusAds:47 - JSON generation date=Fri Dec 04 13:32:05 IST 2026 (1796371325113)
+2026-12-28 08:39:30,936 [INFO] ApiDb:432 - Save user favorites file C:\Users\dell/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-28 08:39:30,936 [INFO] ApiDb:436 - User favorites MCUs=[]
+2026-12-28 08:39:30,936 [INFO] ApiDb:567 - Connected to CubeFinder SQLite database (C:\Users\dell\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2026-12-28 08:39:31,217 [INFO] ApiDb:654 - CubeFinder database Data Model version=2.1
+2026-12-28 08:39:31,217 [INFO] ApiDb:655 - CubeFinder database Configuration version=3.0.42
+2026-12-28 08:39:31,217 [INFO] ApiDb:656 - CubeFinder database generation date=2026-12-21 (1797842992)
+2026-12-28 08:39:31,217 [INFO] ApiDb:657 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.1.0, FP-SNS-MOTENV1_V5.1.0, FP-SNS-MOTENVWB1_V1.5.0, FP-SNS-SMARTAG2_V1.2.0, FP-SNS-STBOX1_V2.1.0, STM32Cube_FW_C0_V1.4.1, STM32Cube_FW_F4_V1.28.3, STM32Cube_FW_F7_V1.17.4, STM32Cube_FW_G0_V1.6.3, STM32Cube_FW_G4_V1.6.2, STM32Cube_FW_H5_V1.7.0, STM32Cube_FW_H7RS_V1.3.0, STM32Cube_FW_H7_V1.13.1, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L4_V1.18.2, STM32Cube_FW_L5_V1.6.0, STM32Cube_FW_N6_V1.4.1, STM32Cube_FW_U0_V1.3.0, STM32Cube_FW_U3_V1.5.0, STM32Cube_FW_U5_V1.9.0, STM32Cube_FW_WB0_V1.5.0, STM32Cube_FW_WBA_V1.11.0, STM32Cube_FW_WB_V1.25.0, STM32Cube_FW_WL3_V1.6.0, STM32Cube_FW_WL_V1.7.0, X-CUBE-ALGOBUILD_V1.5.0, X-CUBE-ALS_V1.0.2, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7RS_V1.3.0, X-CUBE-AZRTOS-H7_V3.5.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V2.0.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.1.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V4.3.0, X-CUBE-EEPRMA1_V5.2.0, X-CUBE-FREERTOS_V1.6.0, X-CUBE-GNSS1_V7.1.1, X-CUBE-MEMS1_V13.1.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V2.0.0, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-ST67W61_V1.3.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.3, X-CUBE-WBA_V1.1.0]
+2026-12-28 08:39:36,248 [INFO] ApiDb:212 - Found 97 in-development CPN: [NUCLEO-C031C6, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32L4R5QGI6STR, STM32U595ZJT6Q, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U5A5ZJT6Q, STM32U5A9BJY6QTR, STM32U5A9NJH6Q]
+2026-12-28 08:39:36,263 [INFO] DbMcus:201 - Found 5504 MCUs, 5136 are supported
+2026-12-28 08:39:36,263 [INFO] ApiDb:407 - Load user favorites file C:\Users\dell/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-28 08:39:36,263 [INFO] ApiDb:411 - User favorites MCUs=[]
+2026-12-28 08:39:36,263 [INFO] DbMcus:207 - Set 0 / 0 favorites MCUs
+2026-12-28 08:39:39,279 [ERROR] MultiScanPanel:802 - Unable to refresh data
+2026-12-28 08:39:39,279 [INFO] ApiDb:654 - CubeFinder database Data Model version=2.1
+2026-12-28 08:39:39,279 [INFO] ApiDb:655 - CubeFinder database Configuration version=3.0.42
+2026-12-28 08:39:39,279 [INFO] ApiDb:656 - CubeFinder database generation date=2026-12-21 (1797842992)
+2026-12-28 08:39:39,279 [INFO] ApiDb:657 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.1.0, FP-SNS-MOTENV1_V5.1.0, FP-SNS-MOTENVWB1_V1.5.0, FP-SNS-SMARTAG2_V1.2.0, FP-SNS-STBOX1_V2.1.0, STM32Cube_FW_C0_V1.4.1, STM32Cube_FW_F4_V1.28.3, STM32Cube_FW_F7_V1.17.4, STM32Cube_FW_G0_V1.6.3, STM32Cube_FW_G4_V1.6.2, STM32Cube_FW_H5_V1.7.0, STM32Cube_FW_H7RS_V1.3.0, STM32Cube_FW_H7_V1.13.1, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L4_V1.18.2, STM32Cube_FW_L5_V1.6.0, STM32Cube_FW_N6_V1.4.1, STM32Cube_FW_U0_V1.3.0, STM32Cube_FW_U3_V1.5.0, STM32Cube_FW_U5_V1.9.0, STM32Cube_FW_WB0_V1.5.0, STM32Cube_FW_WBA_V1.11.0, STM32Cube_FW_WB_V1.25.0, STM32Cube_FW_WL3_V1.6.0, STM32Cube_FW_WL_V1.7.0, X-CUBE-ALGOBUILD_V1.5.0, X-CUBE-ALS_V1.0.2, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7RS_V1.3.0, X-CUBE-AZRTOS-H7_V3.5.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V2.0.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.1.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V4.3.0, X-CUBE-EEPRMA1_V5.2.0, X-CUBE-FREERTOS_V1.6.0, X-CUBE-GNSS1_V7.1.1, X-CUBE-MEMS1_V13.1.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V2.0.0, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-ST67W61_V1.3.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.3, X-CUBE-WBA_V1.1.0]
+2026-12-28 08:39:39,435 [INFO] DbBoardsSqlite:220 - include board P-NUCLEO-WB55-NUCLEO as a kit item of type 'Nucleo-64'
+2026-12-28 08:39:39,435 [INFO] DbBoardsSqlite:220 - include board P-NUCLEO-WB55-USBDONGLE as a kit item of type 'Nucleo USB Dongle'
+2026-12-28 08:39:39,435 [INFO] DbBoardsSqlite:220 - include board STEVAL-IDP005V1 as a kit item of type 'Evaluation Board'
+2026-12-28 08:39:39,435 [INFO] DbBoardsSqlite:220 - include board STEVAL-IDP005V2 as a kit item of type 'Evaluation Board'
+2026-12-28 08:39:39,654 [INFO] ApiDb:212 - Found 97 in-development CPN: [NUCLEO-C031C6, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32L4R5QGI6STR, STM32U595ZJT6Q, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U5A5ZJT6Q, STM32U5A9BJY6QTR, STM32U5A9NJH6Q]
+2026-12-28 08:39:39,747 [INFO] BoardInfo:872 - No configuration file found for board B-G473E-ZEST1S
+2026-12-28 08:39:39,747 [INFO] DbBoards:144 - Board is not supported: B-G473E-ZEST1S
+2026-12-28 08:39:39,857 [INFO] BoardInfo:872 - No configuration file found for board B-WB1M-WPAN1
+2026-12-28 08:39:39,857 [INFO] DbBoards:144 - Board is not supported: B-WB1M-WPAN1
+2026-12-28 08:39:39,857 [INFO] BoardInfo:872 - No configuration file found for board B-WBA5M-WPAN
+2026-12-28 08:39:39,857 [INFO] DbBoards:144 - Board is not supported: B-WBA5M-WPAN
+2026-12-28 08:39:39,857 [INFO] BoardInfo:872 - No configuration file found for board B-WL5M-SUBG1
+2026-12-28 08:39:39,857 [INFO] DbBoards:144 - Board is not supported: B-WL5M-SUBG1
+2026-12-28 08:39:39,888 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-C051C8
+2026-12-28 08:39:39,888 [INFO] DbBoards:144 - Board is not supported: NUCLEO-C051C8
+2026-12-28 08:39:39,888 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-C071RB
+2026-12-28 08:39:39,888 [INFO] DbBoards:144 - Board is not supported: NUCLEO-C071RB
+2026-12-28 08:39:39,888 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-C092RC
+2026-12-28 08:39:39,888 [INFO] DbBoards:144 - Board is not supported: NUCLEO-C092RC
+2026-12-28 08:39:40,200 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H503RB
+2026-12-28 08:39:40,200 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H503RB
+2026-12-28 08:39:40,216 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H533RE
+2026-12-28 08:39:40,216 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H533RE
+2026-12-28 08:39:40,216 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H553ZG
+2026-12-28 08:39:40,216 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H553ZG
+2026-12-28 08:39:40,232 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H563ZI
+2026-12-28 08:39:40,232 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H563ZI
+2026-12-28 08:39:40,232 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H5E5ZJ
+2026-12-28 08:39:40,232 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H5E5ZJ
+2026-12-28 08:39:40,263 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H7S3L8
+2026-12-28 08:39:40,263 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H7S3L8
+2026-12-28 08:39:40,341 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-N657X0-Q
+2026-12-28 08:39:40,341 [INFO] DbBoards:144 - Board is not supported: NUCLEO-N657X0-Q
+2026-12-28 08:39:40,341 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U031R8
+2026-12-28 08:39:40,341 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U031R8
+2026-12-28 08:39:40,341 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U083RC
+2026-12-28 08:39:40,341 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U083RC
+2026-12-28 08:39:40,341 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U385RG-Q
+2026-12-28 08:39:40,341 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U385RG-Q
+2026-12-28 08:39:40,341 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U3C5ZI-Q
+2026-12-28 08:39:40,341 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U3C5ZI-Q
+2026-12-28 08:39:40,341 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U545RE-Q
+2026-12-28 08:39:40,357 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U545RE-Q
+2026-12-28 08:39:40,357 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U5A5ZJ-Q
+2026-12-28 08:39:40,357 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U5A5ZJ-Q
+2026-12-28 08:39:40,357 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WB05KZ
+2026-12-28 08:39:40,357 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WB05KZ
+2026-12-28 08:39:40,357 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WB07CC
+2026-12-28 08:39:40,357 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WB07CC
+2026-12-28 08:39:40,357 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WB09KE
+2026-12-28 08:39:40,372 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WB09KE
+2026-12-28 08:39:40,372 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA25CE1
+2026-12-28 08:39:40,372 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA25CE1
+2026-12-28 08:39:40,388 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA52CG
+2026-12-28 08:39:40,388 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA52CG
+2026-12-28 08:39:40,388 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA55CG
+2026-12-28 08:39:40,388 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA55CG
+2026-12-28 08:39:40,388 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA65RI
+2026-12-28 08:39:40,388 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA65RI
+2026-12-28 08:39:40,404 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL33CC1
+2026-12-28 08:39:40,404 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL33CC1
+2026-12-28 08:39:40,404 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL33CC2
+2026-12-28 08:39:40,404 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL33CC2
+2026-12-28 08:39:40,404 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL3RKB1
+2026-12-28 08:39:40,404 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL3RKB1
+2026-12-28 08:39:40,404 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL3RKB2
+2026-12-28 08:39:40,404 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL3RKB2
+2026-12-28 08:39:40,419 [INFO] BoardInfo:872 - No configuration file found for board P-NUCLEO-WB55
+2026-12-28 08:39:40,419 [INFO] DbBoards:144 - Kit is not supported: P-NUCLEO-WB55
+2026-12-28 08:39:40,435 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-ASTRA1B
+2026-12-28 08:39:40,435 [INFO] DbBoards:144 - Board is not supported: STEVAL-ASTRA1B
+2026-12-28 08:39:40,435 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-BFA001V1B
+2026-12-28 08:39:40,435 [INFO] DbBoards:144 - Kit is not supported: STEVAL-BFA001V1B
+2026-12-28 08:39:40,435 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-BFA001V2B
+2026-12-28 08:39:40,435 [INFO] DbBoards:144 - Kit is not supported: STEVAL-BFA001V2B
+2026-12-28 08:39:40,450 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-MKBOXPRO
+2026-12-28 08:39:40,450 [INFO] DbBoards:144 - Board is not supported: STEVAL-MKBOXPRO
+2026-12-28 08:39:40,450 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-PROTEUS1
+2026-12-28 08:39:40,450 [INFO] DbBoards:144 - Board is not supported: STEVAL-PROTEUS1
+2026-12-28 08:39:40,450 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-SMARTAG2
+2026-12-28 08:39:40,450 [INFO] DbBoards:144 - Board is not supported: STEVAL-SMARTAG2
+2026-12-28 08:39:40,466 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-STWINBX1
+2026-12-28 08:39:40,466 [INFO] DbBoards:144 - Board is not supported: STEVAL-STWINBX1
+2026-12-28 08:39:40,466 [INFO] BoardInfo:872 - No configuration file found for board STM320518-EVAL
+2026-12-28 08:39:40,466 [INFO] DbBoards:144 - Board is not supported: STM320518-EVAL
+2026-12-28 08:39:40,669 [INFO] BoardInfo:872 - No configuration file found for board STM32H573I-DK
+2026-12-28 08:39:40,669 [INFO] DbBoards:144 - Board is not supported: STM32H573I-DK
+2026-12-28 08:39:40,669 [INFO] BoardInfo:872 - No configuration file found for board STM32H5F5J-DK
+2026-12-28 08:39:40,669 [INFO] DbBoards:144 - Board is not supported: STM32H5F5J-DK
+2026-12-28 08:39:40,716 [INFO] BoardInfo:872 - No configuration file found for board STM32H7S78-DK
+2026-12-28 08:39:40,716 [INFO] DbBoards:144 - Board is not supported: STM32H7S78-DK
+2026-12-28 08:39:40,810 [INFO] BoardInfo:872 - No configuration file found for board STM32MP135F-DK
+2026-12-28 08:39:40,810 [INFO] DbBoards:144 - Board is not supported: STM32MP135F-DK
+2026-12-28 08:39:40,825 [INFO] BoardInfo:872 - No configuration file found for board STM32MP215F-DK
+2026-12-28 08:39:40,825 [INFO] DbBoards:144 - Board is not supported: STM32MP215F-DK
+2026-12-28 08:39:40,825 [INFO] BoardInfo:872 - No configuration file found for board STM32MP257F-DK
+2026-12-28 08:39:40,841 [INFO] DbBoards:144 - Board is not supported: STM32MP257F-DK
+2026-12-28 08:39:40,841 [INFO] BoardInfo:872 - No configuration file found for board STM32MP257F-EV1
+2026-12-28 08:39:40,841 [INFO] DbBoards:144 - Board is not supported: STM32MP257F-EV1
+2026-12-28 08:39:40,841 [INFO] BoardInfo:872 - No configuration file found for board STM32N6570-DK
+2026-12-28 08:39:40,841 [INFO] DbBoards:144 - Board is not supported: STM32N6570-DK
+2026-12-28 08:39:40,841 [INFO] BoardInfo:872 - No configuration file found for board STM32U083C-DK
+2026-12-28 08:39:40,841 [INFO] DbBoards:144 - Board is not supported: STM32U083C-DK
+2026-12-28 08:39:40,857 [INFO] BoardInfo:872 - No configuration file found for board STM32U5A9J-DK
+2026-12-28 08:39:40,857 [INFO] DbBoards:144 - Board is not supported: STM32U5A9J-DK
+2026-12-28 08:39:40,857 [INFO] BoardInfo:872 - No configuration file found for board STM32U5G9J-DK1
+2026-12-28 08:39:40,857 [INFO] DbBoards:144 - Board is not supported: STM32U5G9J-DK1
+2026-12-28 08:39:40,857 [INFO] BoardInfo:872 - No configuration file found for board STM32U5G9J-DK2
+2026-12-28 08:39:40,857 [INFO] DbBoards:144 - Board is not supported: STM32U5G9J-DK2
+2026-12-28 08:39:40,872 [INFO] BoardInfo:872 - No configuration file found for board STM32WBA55G-DK1
+2026-12-28 08:39:40,872 [INFO] DbBoards:144 - Board is not supported: STM32WBA55G-DK1
+2026-12-28 08:39:40,872 [INFO] BoardInfo:872 - No configuration file found for board STM32WBA65I-DK1
+2026-12-28 08:39:40,872 [INFO] DbBoards:144 - Board is not supported: STM32WBA65I-DK1
+2026-12-28 08:39:40,872 [INFO] DbBoards:148 - Found 219 boards, 165 are supported
+2026-12-28 08:39:40,888 [INFO] ApiDb:407 - Load user favorites file C:\Users\dell/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2026-12-28 08:39:40,888 [INFO] ApiDb:411 - User favorites Boards=[]
+2026-12-28 08:39:40,888 [INFO] DbBoards:174 - Set 0 / 0 favorites Boards
+2026-12-28 08:39:54,912 [INFO] MultiScanPanel:195 - Auto-refresh data requested => check proxy status ongoing
+2026-12-28 08:39:55,303 [INFO] LoadUrlFilesThread:173 - End of LoadServerUrlFiles without Thread
+2026-12-28 08:39:55,303 [INFO] DetailPanel:315 - Set advertising image to C:/Users/dell/STM32Cube/Repository/\en.cube-for-agenticai-cubemx.png
+2026-12-28 08:39:55,334 [INFO] DbBoards:259 - Loading board mini-images...
+2026-12-28 08:39:55,334 [ERROR] DbBoards:276 - Image file not found for board B-G473E-ZEST1S: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/b-g473e-zest1s-image-perspective.jpg
+2026-12-28 08:39:55,662 [ERROR] DbBoards:276 - Image file not found for board B-WB1M-WPAN1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-b-wb1m-wpan1.jpg
+2026-12-28 08:39:55,662 [ERROR] DbBoards:276 - Image file not found for board B-WBA5M-WPAN: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-b-wba5m-wpan-ceb.jpg
+2026-12-28 08:39:55,662 [ERROR] DbBoards:276 - Image file not found for board B-WL5M-SUBG1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-b-wl5m-subg1.jpg
+2026-12-28 08:39:55,662 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C031C6: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c031c6.jpg
+2026-12-28 08:39:55,662 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C051C8: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c051c8.jpg
+2026-12-28 08:39:55,678 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C071RB: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c071rb.jpg
+2026-12-28 08:39:55,678 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C092RC: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c092rc.jpg
+2026-12-28 08:39:57,100 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H503RB: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-h503rb-estore.jpg
+2026-12-28 08:39:57,100 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H533RE: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h533re.jpg
+2026-12-28 08:39:57,100 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H553ZG: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h553zg-board-image.jpg
+2026-12-28 08:39:57,100 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H563ZI: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-h563zi-estore.jpg
+2026-12-28 08:39:57,100 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H5E5ZJ: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h5e5zj-board-photo.jpg
+2026-12-28 08:39:57,412 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H7S3L8: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h7s3l8.jpg
+2026-12-28 08:39:58,724 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-N657X0-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-n657x0-q.jpg
+2026-12-28 08:39:58,724 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U031R8: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u031r8.jpg
+2026-12-28 08:39:58,724 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U083RC: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u083rc.jpg
+2026-12-28 08:39:58,724 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U385RG-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u385rg-q.jpg
+2026-12-28 08:39:58,724 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U3C5ZI-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u3c5zi-q-top-view.jpg
+2026-12-28 08:39:58,724 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U545RE-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u545re-q.jpg
+2026-12-28 08:39:58,771 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U5A5ZJ-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u545re-q.jpg
+2026-12-28 08:39:58,771 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WB05KZ: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wb05kz.jpg
+2026-12-28 08:39:58,771 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WB07CC: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bn-stm32wb0-board.jpg
+2026-12-28 08:39:58,771 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WB09KE: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wb09ke.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA25CE1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba25ce1-image.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA52CG: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba52cg-board-photo.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA55CG: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba55cg.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA65RI: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba65ri-board-photo.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL33CC1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl33cc1-board-photo.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL33CC2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl33cc2-board-photo.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL3RKB1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl3rkb1-board-photo.jpg
+2026-12-28 08:39:59,240 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL3RKB2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl3rkb2-board-photo.jpg
+2026-12-28 08:39:59,365 [ERROR] DbBoards:276 - Image file not found for board P-L496G-CELL01: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/P-L496G-CELL01.jpg
+2026-12-28 08:39:59,459 [ERROR] DbBoards:276 - Image file not found for board STEVAL-ASTRA1B: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/STEVAL-ASTRA1B_Image.jpg
+2026-12-28 08:39:59,506 [ERROR] DbBoards:276 - Image file not found for board STEVAL-MKBOXPRO: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/steval-mkboxpro-image.jpg
+2026-12-28 08:39:59,521 [ERROR] DbBoards:276 - Image file not found for board STEVAL-PROTEUS1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/steval-proteus1_image.jpg
+2026-12-28 08:39:59,521 [ERROR] DbBoards:276 - Image file not found for board STEVAL-SMARTAG2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/steval-smartag2-image.jpg
+2026-12-28 08:39:59,521 [ERROR] DbBoards:276 - Image file not found for board STEVAL-STWINBX1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stwinbx1-image.jpg
+2026-12-28 08:39:59,881 [ERROR] DbBoards:276 - Image file not found for board STM320518-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm320518-eval.jpg
+2026-12-28 08:40:00,037 [ERROR] DbBoards:279 - No image file defined for board STM32091C-EVAL
+2026-12-28 08:40:00,037 [ERROR] DbBoards:279 - No image file defined for board STM32100E-EVAL
+2026-12-28 08:40:00,037 [ERROR] DbBoards:279 - No image file defined for board STM3210C-EVAL
+2026-12-28 08:40:00,099 [ERROR] DbBoards:279 - No image file defined for board STM3221G-EVAL
+2026-12-28 08:40:00,099 [ERROR] DbBoards:276 - Image file not found for board STM32303C-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32303c-eval.jpg
+2026-12-28 08:40:00,302 [ERROR] DbBoards:276 - Image file not found for board STM32469I-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32469i-eval.jpg
+2026-12-28 08:40:00,302 [ERROR] DbBoards:279 - No image file defined for board STM32479I-EVAL
+2026-12-28 08:40:00,334 [ERROR] DbBoards:276 - Image file not found for board STM32C0116-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-stm32c0116-dk.jpg
+2026-12-28 08:40:00,334 [ERROR] DbBoards:276 - Image file not found for board STM32C0316-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-stm32c0316-dk.jpg
+2026-12-28 08:40:00,412 [ERROR] DbBoards:279 - No image file defined for board STM32F401C-DISCO
+2026-12-28 08:40:00,552 [ERROR] DbBoards:279 - No image file defined for board STM32F7308-DK
+2026-12-28 08:40:00,662 [ERROR] DbBoards:276 - Image file not found for board STM32F779I-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32f779i-eval.jpg
+2026-12-28 08:40:00,880 [ERROR] DbBoards:276 - Image file not found for board STM32H573I-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-stm32h573i-dk-estore.jpg
+2026-12-28 08:40:00,880 [ERROR] DbBoards:276 - Image file not found for board STM32H5F5J-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32h5f5j-dk.jpg
+2026-12-28 08:40:01,474 [ERROR] DbBoards:276 - Image file not found for board STM32H7S78-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32h7s78-dk.jpg
+2026-12-28 08:40:01,474 [ERROR] DbBoards:276 - Image file not found for board STM32L-DISCOVERY: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32l-discovery_board.jpg
+2026-12-28 08:40:01,568 [ERROR] DbBoards:279 - No image file defined for board STM32L152D-EVAL
+2026-12-28 08:40:01,833 [ERROR] DbBoards:276 - Image file not found for board STM32MP135F-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/web-stm32mp135f-dk-board.jpg
+2026-12-28 08:40:01,958 [ERROR] DbBoards:276 - Image file not found for board STM32MP215F-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32mp215f-dk-board-image.jpg
+2026-12-28 08:40:01,958 [ERROR] DbBoards:276 - Image file not found for board STM32MP257F-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32mp257f-dk.jpg
+2026-12-28 08:40:01,958 [ERROR] DbBoards:276 - Image file not found for board STM32MP257F-EV1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/st32499-mb1936c-perspective.jpg
+2026-12-28 08:40:01,958 [ERROR] DbBoards:276 - Image file not found for board STM32N6570-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32n6570-dk.jpg
+2026-12-28 08:40:01,958 [ERROR] DbBoards:276 - Image file not found for board STM32U083C-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32u083c-dk.jpg
+2026-12-28 08:40:02,021 [ERROR] DbBoards:279 - No image file defined for board STM32U5A9J-DK
+2026-12-28 08:40:02,021 [ERROR] DbBoards:276 - Image file not found for board STM32U5G9J-DK1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32u5g9j-dk1-board-photo.jpg
+2026-12-28 08:40:02,021 [ERROR] DbBoards:276 - Image file not found for board STM32U5G9J-DK2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32u5g9j-dk2-board-photo.jpg
+2026-12-28 08:40:02,052 [ERROR] DbBoards:276 - Image file not found for board STM32WBA55G-DK1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32wba55g-dk1.jpg
+2026-12-28 08:40:02,052 [ERROR] DbBoards:276 - Image file not found for board STM32WBA65I-DK1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32wba65i-dk1.jpg
+2026-12-28 08:40:02,052 [INFO] DbBoards:282 - Loaded 152 board mini-images
+2026-12-28 08:40:02,458 [INFO] MultiScanPanel:787 - Auto Refresh Data is needed due to updater interval setting
+2026-12-28 08:40:02,927 [INFO] ServerAccessManage:359 - Download File mcusAds.json._tmp_
+2026-12-28 08:40:03,099 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:40:04,161 [INFO] ServerAccessManage:359 - Download File cube-finder-db.zip
+2026-12-28 08:40:22,430 [INFO] FileExtend:235 - Unzip File : cube-finder-db.zip
+2026-12-28 08:40:22,430 [INFO] FileExtend:250 - Standard Zip Deflate
+2026-12-28 08:40:24,430 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:40:24,571 [ERROR] ServerAccessManage:1032 - Warning during Server Connexion :  Unknown host xsel.stmcufinder.com
+2026-12-28 08:40:24,571 [ERROR] ServerAccessManage:537 - Unknown host server name. : crdb.zip.
+2026-12-28 08:40:30,420 [INFO] LoadUrlFilesThread:146 - End of LoadUrlFiles Thread
+2026-12-28 08:40:32,044 [INFO] DbMcusAds:47 - JSON generation date=Fri Dec 04 13:32:05 IST 2026 (1796371325113)
+2026-12-28 08:40:32,044 [INFO] ApiDb:432 - Save user favorites file C:\Users\dell/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-28 08:40:32,044 [INFO] ApiDb:436 - User favorites MCUs=[]
+2026-12-28 08:40:32,044 [INFO] ApiDb:567 - Connected to CubeFinder SQLite database (C:\Users\dell\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2026-12-28 08:40:32,279 [INFO] ApiDb:654 - CubeFinder database Data Model version=2.1
+2026-12-28 08:40:32,279 [INFO] ApiDb:655 - CubeFinder database Configuration version=3.0.42
+2026-12-28 08:40:32,279 [INFO] ApiDb:656 - CubeFinder database generation date=2026-12-21 (1797842992)
+2026-12-28 08:40:32,279 [INFO] ApiDb:657 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.1.0, FP-SNS-MOTENV1_V5.1.0, FP-SNS-MOTENVWB1_V1.5.0, FP-SNS-SMARTAG2_V1.2.0, FP-SNS-STBOX1_V2.1.0, STM32Cube_FW_C0_V1.4.1, STM32Cube_FW_F4_V1.28.3, STM32Cube_FW_F7_V1.17.4, STM32Cube_FW_G0_V1.6.3, STM32Cube_FW_G4_V1.6.2, STM32Cube_FW_H5_V1.7.0, STM32Cube_FW_H7RS_V1.3.0, STM32Cube_FW_H7_V1.13.1, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L4_V1.18.2, STM32Cube_FW_L5_V1.6.0, STM32Cube_FW_N6_V1.4.1, STM32Cube_FW_U0_V1.3.0, STM32Cube_FW_U3_V1.5.0, STM32Cube_FW_U5_V1.9.0, STM32Cube_FW_WB0_V1.5.0, STM32Cube_FW_WBA_V1.11.0, STM32Cube_FW_WB_V1.25.0, STM32Cube_FW_WL3_V1.6.0, STM32Cube_FW_WL_V1.7.0, X-CUBE-ALGOBUILD_V1.5.0, X-CUBE-ALS_V1.0.2, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7RS_V1.3.0, X-CUBE-AZRTOS-H7_V3.5.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V2.0.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.1.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V4.3.0, X-CUBE-EEPRMA1_V5.2.0, X-CUBE-FREERTOS_V1.6.0, X-CUBE-GNSS1_V7.1.1, X-CUBE-MEMS1_V13.1.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V2.0.0, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-ST67W61_V1.3.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.3, X-CUBE-WBA_V1.1.0]
+2026-12-28 08:40:37,802 [INFO] ApiDb:212 - Found 97 in-development CPN: [NUCLEO-C031C6, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32L4R5QGI6STR, STM32U595ZJT6Q, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U5A5ZJT6Q, STM32U5A9BJY6QTR, STM32U5A9NJH6Q]
+2026-12-28 08:40:37,802 [INFO] DbMcus:201 - Found 5504 MCUs, 5136 are supported
+2026-12-28 08:40:37,802 [INFO] ApiDb:407 - Load user favorites file C:\Users\dell/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-28 08:40:37,802 [INFO] ApiDb:411 - User favorites MCUs=[]
+2026-12-28 08:40:37,802 [INFO] DbMcus:207 - Set 0 / 0 favorites MCUs
+2026-12-28 08:40:39,473 [INFO] ApiDb:432 - Save user favorites file C:\Users\dell/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2026-12-28 08:40:39,473 [INFO] ApiDb:436 - User favorites Boards=[]
+2026-12-28 08:40:39,489 [INFO] ApiDb:567 - Connected to CubeFinder SQLite database (C:\Users\dell\.stmcufinder\plugins\mcufinder\mcu\cube-finder-db.db)
+2026-12-28 08:40:39,677 [INFO] ApiDb:654 - CubeFinder database Data Model version=2.1
+2026-12-28 08:40:39,677 [INFO] ApiDb:655 - CubeFinder database Configuration version=3.0.42
+2026-12-28 08:40:39,677 [INFO] ApiDb:656 - CubeFinder database generation date=2026-12-21 (1797842992)
+2026-12-28 08:40:39,677 [INFO] ApiDb:657 - CubeFinder database FW Pack versions=[FP-ATR-ASTRA1_V2.0.0, FP-SNS-FLIGHT1_V5.1.0, FP-SNS-MOTENV1_V5.1.0, FP-SNS-MOTENVWB1_V1.5.0, FP-SNS-SMARTAG2_V1.2.0, FP-SNS-STBOX1_V2.1.0, STM32Cube_FW_C0_V1.4.1, STM32Cube_FW_F4_V1.28.3, STM32Cube_FW_F7_V1.17.4, STM32Cube_FW_G0_V1.6.3, STM32Cube_FW_G4_V1.6.2, STM32Cube_FW_H5_V1.7.0, STM32Cube_FW_H7RS_V1.3.0, STM32Cube_FW_H7_V1.13.1, STM32Cube_FW_L0_V1.12.2, STM32Cube_FW_L4_V1.18.2, STM32Cube_FW_L5_V1.6.0, STM32Cube_FW_N6_V1.4.1, STM32Cube_FW_U0_V1.3.0, STM32Cube_FW_U3_V1.5.0, STM32Cube_FW_U5_V1.9.0, STM32Cube_FW_WB0_V1.5.0, STM32Cube_FW_WBA_V1.11.0, STM32Cube_FW_WB_V1.25.0, STM32Cube_FW_WL3_V1.6.0, STM32Cube_FW_WL_V1.7.0, X-CUBE-ALGOBUILD_V1.5.0, X-CUBE-ALS_V1.0.2, X-CUBE-AZRTOS-F4_V1.1.0, X-CUBE-AZRTOS-F7_V1.1.0, X-CUBE-AZRTOS-G0_V1.1.0, X-CUBE-AZRTOS-G4_V2.0.0, X-CUBE-AZRTOS-H7RS_V1.3.0, X-CUBE-AZRTOS-H7_V3.5.0, X-CUBE-AZRTOS-L4_V2.0.0, X-CUBE-AZRTOS-L5_V2.0.0, X-CUBE-AZRTOS-WB_V2.0.0, X-CUBE-AZRTOS-WL_V2.0.0, X-CUBE-BLE1_V7.1.0, X-CUBE-BLE2_V3.3.0, X-CUBE-BLEMGR_V4.3.0, X-CUBE-EEPRMA1_V5.2.0, X-CUBE-FREERTOS_V1.6.0, X-CUBE-GNSS1_V7.1.1, X-CUBE-MEMS1_V13.1.0, X-CUBE-NFC4_V3.0.0, X-CUBE-NFC7_V2.0.0, X-CUBE-SFXS2LP1_V4.0.0, X-CUBE-ST67W61_V1.3.0, X-CUBE-SUBG2_V5.0.0, X-CUBE-TOF1_V3.4.3, X-CUBE-WBA_V1.1.0]
+2026-12-28 08:40:39,770 [INFO] DbBoardsSqlite:220 - include board P-NUCLEO-WB55-NUCLEO as a kit item of type 'Nucleo-64'
+2026-12-28 08:40:39,770 [INFO] DbBoardsSqlite:220 - include board P-NUCLEO-WB55-USBDONGLE as a kit item of type 'Nucleo USB Dongle'
+2026-12-28 08:40:39,770 [INFO] DbBoardsSqlite:220 - include board STEVAL-IDP005V1 as a kit item of type 'Evaluation Board'
+2026-12-28 08:40:39,770 [INFO] DbBoardsSqlite:220 - include board STEVAL-IDP005V2 as a kit item of type 'Evaluation Board'
+2026-12-28 08:40:39,942 [INFO] ApiDb:212 - Found 97 in-development CPN: [NUCLEO-C031C6, STM32C0116-DK, STM32C011D6Y3TR, STM32C011D6Y6TR, STM32C011F4P3, STM32C011F4P6, STM32C011F4U3, STM32C011F4U6TR, STM32C011F6P3, STM32C011F6P6, STM32C011F6U3, STM32C011F6U6TR, STM32C011J4M3, STM32C011J4M6, STM32C011J6M3, STM32C011J6M6, STM32C0316-DK, STM32C031C4T3, STM32C031C4T6, STM32C031C4U3, STM32C031C4U6, STM32C031C6T3, STM32C031C6T6, STM32C031C6U3, STM32C031C6U6, STM32C031F4P3, STM32C031F4P6, STM32C031F6P3, STM32C031F6P6, STM32C031G4U3, STM32C031G4U6, STM32C031G6U3, STM32C031G6U6, STM32C031K4T3, STM32C031K4T6, STM32C031K4U3, STM32C031K4U6, STM32C031K6T3, STM32C031K6T6, STM32C031K6U3, STM32C031K6U6, STM32G071K8TXN, STM32G071K8UXN, STM32G081GBU6N, STM32G081KBT6N, STM32G081KBUXN, STM32G0B1CCT6N, STM32G0B1KCT6, STM32G0B1NEY6, STM32G0B1NEY6TR, STM32G0B1RCT6N, STM32G0C1CCT6, STM32G0C1CCT6N, STM32G0C1CCU6N, STM32G0C1CET6N, STM32G0C1CEU6N, STM32G0C1KCT6, STM32G0C1NEY6TR, STM32G0C1RCI6N, STM32G0C1RCT6N, STM32G0C1REI6N, STM32G0C1RET6N, STM32G0C1VCI6, STM32G0C1VEI6, STM32G471CCT6, STM32G471CCU6, STM32G471CET3, STM32G471CET6, STM32G471CEU3, STM32G471CEU6, STM32G471MCT6, STM32G471MET3, STM32G471MET6, STM32G471MEY6TR, STM32G471QCT6, STM32G471QET3, STM32G471RCT6, STM32G471RET3, STM32G471RET6, STM32G471VCH6, STM32G471VCI6, STM32G471VCT6, STM32G471VEH3, STM32G471VEH6, STM32G471VEI3, STM32G471VEI6, STM32G471VET3, STM32G471VET6, STM32G474CCT6, STM32L4R5QGI6STR, STM32U595ZJT6Q, STM32U599BJY6QTR, STM32U599NIH6Q, STM32U599NJH6Q, STM32U5A5ZJT6Q, STM32U5A9BJY6QTR, STM32U5A9NJH6Q]
+2026-12-28 08:40:39,942 [INFO] BoardInfo:872 - No configuration file found for board B-G473E-ZEST1S
+2026-12-28 08:40:39,942 [INFO] DbBoards:144 - Board is not supported: B-G473E-ZEST1S
+2026-12-28 08:40:39,958 [INFO] BoardInfo:872 - No configuration file found for board B-WB1M-WPAN1
+2026-12-28 08:40:39,958 [INFO] DbBoards:144 - Board is not supported: B-WB1M-WPAN1
+2026-12-28 08:40:39,958 [INFO] BoardInfo:872 - No configuration file found for board B-WBA5M-WPAN
+2026-12-28 08:40:39,958 [INFO] DbBoards:144 - Board is not supported: B-WBA5M-WPAN
+2026-12-28 08:40:39,973 [INFO] BoardInfo:872 - No configuration file found for board B-WL5M-SUBG1
+2026-12-28 08:40:39,973 [INFO] DbBoards:144 - Board is not supported: B-WL5M-SUBG1
+2026-12-28 08:40:39,973 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-C051C8
+2026-12-28 08:40:39,973 [INFO] DbBoards:144 - Board is not supported: NUCLEO-C051C8
+2026-12-28 08:40:39,973 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-C071RB
+2026-12-28 08:40:39,973 [INFO] DbBoards:144 - Board is not supported: NUCLEO-C071RB
+2026-12-28 08:40:39,973 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-C092RC
+2026-12-28 08:40:39,973 [INFO] DbBoards:144 - Board is not supported: NUCLEO-C092RC
+2026-12-28 08:40:40,098 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H503RB
+2026-12-28 08:40:40,098 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H503RB
+2026-12-28 08:40:40,161 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H533RE
+2026-12-28 08:40:40,161 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H533RE
+2026-12-28 08:40:40,161 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H553ZG
+2026-12-28 08:40:40,161 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H553ZG
+2026-12-28 08:40:40,161 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H563ZI
+2026-12-28 08:40:40,161 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H563ZI
+2026-12-28 08:40:40,161 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H5E5ZJ
+2026-12-28 08:40:40,161 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H5E5ZJ
+2026-12-28 08:40:40,192 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-H7S3L8
+2026-12-28 08:40:40,192 [INFO] DbBoards:144 - Board is not supported: NUCLEO-H7S3L8
+2026-12-28 08:40:40,239 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-N657X0-Q
+2026-12-28 08:40:40,239 [INFO] DbBoards:144 - Board is not supported: NUCLEO-N657X0-Q
+2026-12-28 08:40:40,239 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U031R8
+2026-12-28 08:40:40,239 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U031R8
+2026-12-28 08:40:40,239 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U083RC
+2026-12-28 08:40:40,239 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U083RC
+2026-12-28 08:40:40,239 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U385RG-Q
+2026-12-28 08:40:40,239 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U385RG-Q
+2026-12-28 08:40:40,255 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U3C5ZI-Q
+2026-12-28 08:40:40,255 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U3C5ZI-Q
+2026-12-28 08:40:40,255 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U545RE-Q
+2026-12-28 08:40:40,255 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U545RE-Q
+2026-12-28 08:40:40,255 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-U5A5ZJ-Q
+2026-12-28 08:40:40,255 [INFO] DbBoards:144 - Board is not supported: NUCLEO-U5A5ZJ-Q
+2026-12-28 08:40:40,255 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WB05KZ
+2026-12-28 08:40:40,255 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WB05KZ
+2026-12-28 08:40:40,255 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WB07CC
+2026-12-28 08:40:40,255 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WB07CC
+2026-12-28 08:40:40,255 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WB09KE
+2026-12-28 08:40:40,255 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WB09KE
+2026-12-28 08:40:40,270 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA25CE1
+2026-12-28 08:40:40,270 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA25CE1
+2026-12-28 08:40:40,270 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA52CG
+2026-12-28 08:40:40,270 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA52CG
+2026-12-28 08:40:40,270 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA55CG
+2026-12-28 08:40:40,270 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA55CG
+2026-12-28 08:40:40,270 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WBA65RI
+2026-12-28 08:40:40,270 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WBA65RI
+2026-12-28 08:40:40,270 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL33CC1
+2026-12-28 08:40:40,270 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL33CC1
+2026-12-28 08:40:40,270 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL33CC2
+2026-12-28 08:40:40,286 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL33CC2
+2026-12-28 08:40:40,286 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL3RKB1
+2026-12-28 08:40:40,286 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL3RKB1
+2026-12-28 08:40:40,286 [INFO] BoardInfo:872 - No configuration file found for board NUCLEO-WL3RKB2
+2026-12-28 08:40:40,286 [INFO] DbBoards:144 - Board is not supported: NUCLEO-WL3RKB2
+2026-12-28 08:40:40,286 [INFO] BoardInfo:872 - No configuration file found for board P-NUCLEO-WB55
+2026-12-28 08:40:40,286 [INFO] DbBoards:144 - Kit is not supported: P-NUCLEO-WB55
+2026-12-28 08:40:40,302 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-ASTRA1B
+2026-12-28 08:40:40,302 [INFO] DbBoards:144 - Board is not supported: STEVAL-ASTRA1B
+2026-12-28 08:40:40,302 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-BFA001V1B
+2026-12-28 08:40:40,302 [INFO] DbBoards:144 - Kit is not supported: STEVAL-BFA001V1B
+2026-12-28 08:40:40,302 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-BFA001V2B
+2026-12-28 08:40:40,302 [INFO] DbBoards:144 - Kit is not supported: STEVAL-BFA001V2B
+2026-12-28 08:40:40,302 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-MKBOXPRO
+2026-12-28 08:40:40,302 [INFO] DbBoards:144 - Board is not supported: STEVAL-MKBOXPRO
+2026-12-28 08:40:40,317 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-PROTEUS1
+2026-12-28 08:40:40,317 [INFO] DbBoards:144 - Board is not supported: STEVAL-PROTEUS1
+2026-12-28 08:40:40,333 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-SMARTAG2
+2026-12-28 08:40:40,333 [INFO] DbBoards:144 - Board is not supported: STEVAL-SMARTAG2
+2026-12-28 08:40:40,333 [INFO] BoardInfo:872 - No configuration file found for board STEVAL-STWINBX1
+2026-12-28 08:40:40,333 [INFO] DbBoards:144 - Board is not supported: STEVAL-STWINBX1
+2026-12-28 08:40:40,333 [INFO] BoardInfo:872 - No configuration file found for board STM320518-EVAL
+2026-12-28 08:40:40,333 [INFO] DbBoards:144 - Board is not supported: STM320518-EVAL
+2026-12-28 08:40:40,473 [INFO] BoardInfo:872 - No configuration file found for board STM32H573I-DK
+2026-12-28 08:40:40,473 [INFO] DbBoards:144 - Board is not supported: STM32H573I-DK
+2026-12-28 08:40:40,473 [INFO] BoardInfo:872 - No configuration file found for board STM32H5F5J-DK
+2026-12-28 08:40:40,473 [INFO] DbBoards:144 - Board is not supported: STM32H5F5J-DK
+2026-12-28 08:40:40,536 [INFO] BoardInfo:872 - No configuration file found for board STM32H7S78-DK
+2026-12-28 08:40:40,536 [INFO] DbBoards:144 - Board is not supported: STM32H7S78-DK
+2026-12-28 08:40:40,567 [INFO] BoardInfo:872 - No configuration file found for board STM32MP135F-DK
+2026-12-28 08:40:40,567 [INFO] DbBoards:144 - Board is not supported: STM32MP135F-DK
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32MP215F-DK
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32MP215F-DK
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32MP257F-DK
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32MP257F-DK
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32MP257F-EV1
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32MP257F-EV1
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32N6570-DK
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32N6570-DK
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32U083C-DK
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32U083C-DK
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32U5A9J-DK
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32U5A9J-DK
+2026-12-28 08:40:40,583 [INFO] BoardInfo:872 - No configuration file found for board STM32U5G9J-DK1
+2026-12-28 08:40:40,583 [INFO] DbBoards:144 - Board is not supported: STM32U5G9J-DK1
+2026-12-28 08:40:40,598 [INFO] BoardInfo:872 - No configuration file found for board STM32U5G9J-DK2
+2026-12-28 08:40:40,598 [INFO] DbBoards:144 - Board is not supported: STM32U5G9J-DK2
+2026-12-28 08:40:40,598 [INFO] BoardInfo:872 - No configuration file found for board STM32WBA55G-DK1
+2026-12-28 08:40:40,598 [INFO] DbBoards:144 - Board is not supported: STM32WBA55G-DK1
+2026-12-28 08:40:40,598 [INFO] BoardInfo:872 - No configuration file found for board STM32WBA65I-DK1
+2026-12-28 08:40:40,598 [INFO] DbBoards:144 - Board is not supported: STM32WBA65I-DK1
+2026-12-28 08:40:40,598 [INFO] DbBoards:148 - Found 219 boards, 165 are supported
+2026-12-28 08:40:40,598 [INFO] ApiDb:407 - Load user favorites file C:\Users\dell/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2026-12-28 08:40:40,598 [INFO] ApiDb:411 - User favorites Boards=[]
+2026-12-28 08:40:40,598 [INFO] DbBoards:174 - Set 0 / 0 favorites Boards
+2026-12-28 08:40:42,036 [ERROR] MultiScanPanel:802 - Unable to refresh data
+2026-12-28 08:40:42,286 [INFO] DbBoards:259 - Loading board mini-images...
+2026-12-28 08:40:42,286 [ERROR] DbBoards:276 - Image file not found for board B-G473E-ZEST1S: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/b-g473e-zest1s-image-perspective.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board B-WB1M-WPAN1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-b-wb1m-wpan1.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board B-WBA5M-WPAN: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-b-wba5m-wpan-ceb.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board B-WL5M-SUBG1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-b-wl5m-subg1.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C031C6: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c031c6.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C051C8: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c051c8.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C071RB: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c071rb.jpg
+2026-12-28 08:40:42,457 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-C092RC: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-c092rc.jpg
+2026-12-28 08:40:43,379 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H503RB: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-h503rb-estore.jpg
+2026-12-28 08:40:43,379 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H533RE: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h533re.jpg
+2026-12-28 08:40:43,379 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H553ZG: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h553zg-board-image.jpg
+2026-12-28 08:40:43,379 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H563ZI: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-nucleo-h563zi-estore.jpg
+2026-12-28 08:40:43,379 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H5E5ZJ: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h5e5zj-board-photo.jpg
+2026-12-28 08:40:43,520 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-H7S3L8: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-h7s3l8.jpg
+2026-12-28 08:40:43,879 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-N657X0-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-n657x0-q.jpg
+2026-12-28 08:40:43,879 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U031R8: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u031r8.jpg
+2026-12-28 08:40:43,879 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U083RC: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u083rc.jpg
+2026-12-28 08:40:43,879 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U385RG-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u385rg-q.jpg
+2026-12-28 08:40:43,879 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U3C5ZI-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u3c5zi-q-top-view.jpg
+2026-12-28 08:40:43,879 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U545RE-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u545re-q.jpg
+2026-12-28 08:40:43,895 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-U5A5ZJ-Q: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-u545re-q.jpg
+2026-12-28 08:40:43,895 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WB05KZ: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wb05kz.jpg
+2026-12-28 08:40:43,895 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WB07CC: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bn-stm32wb0-board.jpg
+2026-12-28 08:40:43,895 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WB09KE: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wb09ke.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA25CE1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba25ce1-image.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA52CG: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba52cg-board-photo.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA55CG: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba55cg.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WBA65RI: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wba65ri-board-photo.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL33CC1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl33cc1-board-photo.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL33CC2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl33cc2-board-photo.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL3RKB1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl3rkb1-board-photo.jpg
+2026-12-28 08:40:43,926 [ERROR] DbBoards:276 - Image file not found for board NUCLEO-WL3RKB2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/nucleo-wl3rkb2-board-photo.jpg
+2026-12-28 08:40:43,973 [ERROR] DbBoards:276 - Image file not found for board P-L496G-CELL01: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/P-L496G-CELL01.jpg
+2026-12-28 08:40:44,035 [ERROR] DbBoards:276 - Image file not found for board STEVAL-ASTRA1B: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/STEVAL-ASTRA1B_Image.jpg
+2026-12-28 08:40:44,051 [ERROR] DbBoards:276 - Image file not found for board STEVAL-MKBOXPRO: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/steval-mkboxpro-image.jpg
+2026-12-28 08:40:44,067 [ERROR] DbBoards:276 - Image file not found for board STEVAL-PROTEUS1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/steval-proteus1_image.jpg
+2026-12-28 08:40:44,067 [ERROR] DbBoards:276 - Image file not found for board STEVAL-SMARTAG2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/steval-smartag2-image.jpg
+2026-12-28 08:40:44,067 [ERROR] DbBoards:276 - Image file not found for board STEVAL-STWINBX1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stwinbx1-image.jpg
+2026-12-28 08:40:44,114 [ERROR] DbBoards:276 - Image file not found for board STM320518-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm320518-eval.jpg
+2026-12-28 08:40:44,114 [ERROR] DbBoards:279 - No image file defined for board STM32091C-EVAL
+2026-12-28 08:40:44,114 [ERROR] DbBoards:279 - No image file defined for board STM32100E-EVAL
+2026-12-28 08:40:44,114 [ERROR] DbBoards:279 - No image file defined for board STM3210C-EVAL
+2026-12-28 08:40:44,129 [ERROR] DbBoards:279 - No image file defined for board STM3221G-EVAL
+2026-12-28 08:40:44,129 [ERROR] DbBoards:276 - Image file not found for board STM32303C-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32303c-eval.jpg
+2026-12-28 08:40:44,192 [ERROR] DbBoards:276 - Image file not found for board STM32469I-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32469i-eval.jpg
+2026-12-28 08:40:44,192 [ERROR] DbBoards:279 - No image file defined for board STM32479I-EVAL
+2026-12-28 08:40:44,207 [ERROR] DbBoards:276 - Image file not found for board STM32C0116-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-stm32c0116-dk.jpg
+2026-12-28 08:40:44,207 [ERROR] DbBoards:276 - Image file not found for board STM32C0316-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-stm32c0316-dk.jpg
+2026-12-28 08:40:44,239 [ERROR] DbBoards:279 - No image file defined for board STM32F401C-DISCO
+2026-12-28 08:40:44,301 [ERROR] DbBoards:279 - No image file defined for board STM32F7308-DK
+2026-12-28 08:40:44,348 [ERROR] DbBoards:276 - Image file not found for board STM32F779I-EVAL: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32f779i-eval.jpg
+2026-12-28 08:40:44,457 [ERROR] DbBoards:276 - Image file not found for board STM32H573I-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/bp-stm32h573i-dk-estore.jpg
+2026-12-28 08:40:44,457 [ERROR] DbBoards:276 - Image file not found for board STM32H5F5J-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32h5f5j-dk.jpg
+2026-12-28 08:40:44,613 [ERROR] DbBoards:276 - Image file not found for board STM32H7S78-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32h7s78-dk.jpg
+2026-12-28 08:40:44,613 [ERROR] DbBoards:276 - Image file not found for board STM32L-DISCOVERY: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32l-discovery_board.jpg
+2026-12-28 08:40:44,645 [ERROR] DbBoards:279 - No image file defined for board STM32L152D-EVAL
+2026-12-28 08:40:44,801 [ERROR] DbBoards:276 - Image file not found for board STM32MP135F-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/web-stm32mp135f-dk-board.jpg
+2026-12-28 08:40:44,879 [ERROR] DbBoards:276 - Image file not found for board STM32MP215F-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32mp215f-dk-board-image.jpg
+2026-12-28 08:40:44,879 [ERROR] DbBoards:276 - Image file not found for board STM32MP257F-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32mp257f-dk.jpg
+2026-12-28 08:40:44,879 [ERROR] DbBoards:276 - Image file not found for board STM32MP257F-EV1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/st32499-mb1936c-perspective.jpg
+2026-12-28 08:40:44,879 [ERROR] DbBoards:276 - Image file not found for board STM32N6570-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32n6570-dk.jpg
+2026-12-28 08:40:44,879 [ERROR] DbBoards:276 - Image file not found for board STM32U083C-DK: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32u083c-dk.jpg
+2026-12-28 08:40:44,895 [ERROR] DbBoards:279 - No image file defined for board STM32U5A9J-DK
+2026-12-28 08:40:44,895 [ERROR] DbBoards:276 - Image file not found for board STM32U5G9J-DK1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32u5g9j-dk1-board-photo.jpg
+2026-12-28 08:40:44,895 [ERROR] DbBoards:276 - Image file not found for board STM32U5G9J-DK2: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32u5g9j-dk2-board-photo.jpg
+2026-12-28 08:40:44,926 [ERROR] DbBoards:276 - Image file not found for board STM32WBA55G-DK1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32wba55g-dk1.jpg
+2026-12-28 08:40:44,926 [ERROR] DbBoards:276 - Image file not found for board STM32WBA65I-DK1: C:\ST\STM32CubeIDE_1.9.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.5.0.202202251913\\db\/plugins/mcufinder/images/boards/stm32wba65i-dk1.jpg
+2026-12-28 08:40:44,926 [INFO] DbBoards:282 - Loaded 152 board mini-images
+2026-12-28 08:42:08,218 [INFO] McuFinderGlobals:52 - Set McuFinderConnectedMode to true
+2026-12-28 08:42:08,218 [INFO] ApiDb:432 - Save user favorites file C:\Users\dell/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-28 08:42:08,218 [INFO] ApiDb:436 - User favorites MCUs=[]
+2026-12-28 08:42:08,218 [INFO] ApiDb:432 - Save user favorites file C:\Users\dell/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2026-12-28 08:42:08,218 [INFO] ApiDb:436 - User favorites Boards=[]
+2026-12-28 08:50:14,639 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true
+2026-12-28 08:51:32,745 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=false
+2026-12-28 08:51:35,179 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true
+2026-12-28 08:51:37,633 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=false
+2026-12-28 08:51:41,106 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true
